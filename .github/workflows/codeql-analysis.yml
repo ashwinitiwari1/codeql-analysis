@@ -16,13 +16,13 @@ jobs:
       security-events: write
       contents: read
     steps:
-        name: checkout repo
+      - name: checkout repo
         uses: actions/checkout@v4
 
-        name: Intialize Code QL 
+      - name: Intialize Code QL 
         uses: github/codeql-action/init@v3
         with:
           languages: javascript-typescript
         
-        name: CodeQL Analysis
+      - name: CodeQL Analysis
         uses: github/codeql-action/analyze@v3 
